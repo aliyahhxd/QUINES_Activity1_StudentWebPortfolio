@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mica | Barbie-Themed Portfolio</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-image: url('images/bg.png');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill=%23ff69b4 d="M16 29s13-8.5 13-17.5S23-1 16 7 3-1 3 11.5 16 29 16 29z"/></svg>') 16 16, auto;
+            color: #333;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .glitter-hover:hover {
+            position: relative;
+            color: #fff !important;
+            animation: glitter 1s infinite;
+        }
+
+        @keyframes glitter {
+            0% {
+                text-shadow: 0 0 2px #fff, 0 0 5px #ffb6c1, 0 0 10px #ff69b4;
+            }
+
+            50% {
+                text-shadow: 0 0 5px #fff, 0 0 10px #ffb6c1, 0 0 20px #ff69b4;
+            }
+
+            100% {
+                text-shadow: 0 0 2px #fff, 0 0 5px #ffb6c1, 0 0 10px #ff69b4;
+            }
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: float 3s linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) translateX(0);
+                opacity: 0.8;
+            }
+
+            50% {
+                transform: translateY(-20px) translateX(5px);
+                opacity: 0.5;
+            }
+
+            100% {
+                transform: translateY(0) translateX(0);
+                opacity: 0.8;
+            }
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 5rem;
+        }
+
+        h2 {
+            font-size: 3rem;
+        }
+
+        h3 {
+            font-size: 2rem;
+        }
+
+        p,
+        li {
+            font-size: 1.5rem;
+            line-height: 2rem;
+        }
+
+        section {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 2rem;
+            border-radius: 2rem;
+        }
+
+        img.profile-pic {
+            border: 4px solid #ff69b4;
+            box-shadow: 0 0 15px #ffb6c1;
+            width: 20rem;
+            height: 20rem;
+            object-fit: cover;
+            border-radius: 2rem;
+        }
+
+        .card-hover {
+            transition: none;
+        }
+
+        nav a {
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        nav .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .white-outline {
+            -webkit-text-stroke: 1px white;
+            text-stroke: 1px white;3
+        }
+    </style>
+</head>
+
+<body class="relative">
+
+    <nav class="fixed top-0 left-0 w-full bg-pink-500 bg-opacity-80 backdrop-blur-md z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-8 py-4 nav-container">
+            <div class="text-white font-bold text-2xl glitter-hover">Mica’s Portfolio 💖</div>
+            <ul class="flex space-x-8 text-white font-semibold">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#reflection">Reflection</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="text-center mt-32 glitter-hover relative z-10">
+        <h1 class="text-pink-700 text-5xl md:text-6xl font-bold">Mica’s Portfolio 💖</h1>
+        <p class="mt-4 text-pink-600 text-2xl md:text-3xl font-bold white-outline">
+            Information Technology Student & Aspiring Web Developer
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-8 py-12 space-y-20">
+
+        <section id="about" class="grid md:grid-cols-2 gap-12 items-center card-hover">
+            <div>
+                <h2 class="text-pink-500 mb-6"><strong>About Me</strong></h2>
+                <p>
+                    Hi! I’m <strong>Mica</strong>, an IT student passionate about creating <span
+                        class="text-pink-600 font-semibold">user-friendly digital solutions</span>.
+                    I enjoy turning ideas into <span class="text-yellow-500 font-semibold">functional web
+                        applications</span> and designing interfaces that are <span
+                        class="text-blue-500 font-semibold">beautiful and easy to use</span>.
+                    I’m also involved in leadership and community projects that sharpen teamwork and problem-solving
+                    skills.
+                </p>
+                <div class="mt-6">
+                    <h3 class="text-pink-500 mb-4">Interests & Goals</h3>
+                    <p><strong>Biggest Accomplishment:</strong> Leading multiple projects including Mayor of PADC,
+                        building <em>CitiRescue</em> & <em>BangkaOne</em>.</p>
+                    <ul class="list-disc ml-6 text-blue-500 mt-2 space-y-2">
+                        <li>Web Development (Frontend & Backend)</li>
+                        <li>UI/UX Design</li>
+                        <li>Database-driven systems</li>
+                        <li>AI-assisted applications</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="images/pfp.jpg" alt="Mica's Profile Picture" class="profile-pic glitter-hover">
+            </div>
+        </section>
+
+        <section id="skills" class="card-hover">
+            <h2 class="text-pink-500 mb-6"> <strong>Skills</strong></h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-blue-500 mb-4">Programming Languages</h3>
+                    <div class="mb-4">
+                        <div class="flex justify-between mb-1"><span>HTML5</span><span
+                                class="font-semibold">99.9%</span></div>
+                        <div class="w-full bg-pink-100 rounded-full h-6">
+                            <div class="bg-pink-500 h-6 rounded-full transition-all duration-500" style="width:99.9%">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex justify-between mb-1"><span>CSS3</span><span class="font-semibold">95%</span>
+                        </div>
+                        <div class="w-full bg-pink-100 rounded-full h-6">
+                            <div class="bg-pink-400 h-6 rounded-full transition-all duration-500" style="width:95%">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex justify-between mb-1"><span>JavaScript</span><span
+                                class="font-semibold">50%</span></div>
+                        <div class="w-full bg-pink-100 rounded-full h-6">
+                            <div class="bg-yellow-400 h-6 rounded-full transition-all duration-500" style="width:50%">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex justify-between mb-1"><span>PHP</span><span class="font-semibold">80%</span>
+                        </div>
+                        <div class="w-full bg-pink-100 rounded-full h-6">
+                            <div class="bg-purple-500 h-6 rounded-full transition-all duration-500" style="width:80%">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex justify-between mb-1"><span>SQL</span><span class="font-semibold">80%</span>
+                        </div>
+                        <div class="w-full bg-pink-100 rounded-full h-6">
+                            <div class="bg-blue-400 h-6 rounded-full transition-all duration-500" style="width:80%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 rounded-xl transition-colors duration-300">
+                    <h3 class="text-blue-500 mb-2">Tools & Frameworks</h3>
+                    <ul class="list-disc ml-6 text-pink-600 space-y-2">
+                        <li>Bootstrap</li>
+                        <li>Tailwind CSS</li>
+                        <li>MySQL</li>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>XAMPP</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="card-hover">
+            <h2 class="text-pink-500 mb-6"><strong>Projects</strong></h2>
+            <div class="space-y-8">
+                <div class="p-6 rounded-2xl bg-white">
+                    <h3 class="text-blue-500 mb-2">CitiRescue</h3>
+                    <p><strong>Description:</strong> A community-focused project providing real-time assistance and
+                        emergency response services.</p>
+                    <p><strong>Achievement:</strong> Ranked 2nd overall in the BSIT 3rd Year student AY 2025-2026 1st
+                        Semester</p>
+                    <p><strong>Role:</strong> Designer & Developer</p>
+                    <p><strong>Technologies:</strong> HTML, CSS, PHP, MySQL, Bootstrap</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white">
+                    <h3 class="text-blue-500 mb-2">BangkaOne</h3>
+                    <p><strong>Description:</strong> System for boating communities to manage records and communication.
+                    </p>
+                    <p><strong>Role:</strong> Frontend & Backend Dev</p>
+                    <p><strong>Technologies:</strong> HTML, CSS, PHP, MySQL</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reflection" class="card-hover">
+            <h2 class="text-pink-500 mb-6"><strong>Reflection</strong></h2>
+            <div class="space-y-4">
+                <p><strong>Technologies Used & Why:</strong> HTML, CSS, JS, PHP, MySQL for dynamic, database-driven
+                    applications. Tailwind & Bootstrap for responsive, aesthetic design.</p>
+                <p><strong>Easiest Part:</strong> Designing layout and organizing content.</p>
+                <p><strong>Most Challenging Part:</strong> Integrating backend with frontend.</p>
+                <p><strong>Technologies I Want to Learn:</strong> React, backend frameworks, AI integration.</p>
+                <p><strong>Future Applications:</strong> Community-focused systems and smart web apps that solve
+                    real-world problems.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-8 text-pink-500 glitter-hover">
+        © 2026 Mica Aaliyah D. Quines BSIT 3-A • Student Web Portfolio
+    </footer>
+
+    <div id="sparkles"></div>
+    <script>
+        const sparklesContainer = document.getElementById('sparkles');
+        for (let i = 0; i < 60; i++) {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            sparkle.style.top = Math.random() * window.innerHeight + 'px';
+            sparkle.style.left = Math.random() * window.innerWidth + 'px';
+            sparkle.style.animationDuration = 2 + Math.random() * 3 + 's';
+            sparkle.style.width = sparkle.style.height = 2 + Math.random() * 6 + 'px';
+            sparklesContainer.appendChild(sparkle);
+        }
+
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
